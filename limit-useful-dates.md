@@ -12,7 +12,7 @@ var yearData = function(callback) {
 }
 
 /**
- * 实例化时将用到的月份方法
+ * 实例化时将用到的月份方法(用户滑动选择年份后，同样也将调用该方法)
  * @param  {integer}   year     用户选择的年份
  * @param  {Function} callback 回调函数，已经在组件中实现相关功能，只要把可用数据传入即可
  * @return
@@ -22,7 +22,7 @@ var monthData = function (year, callback) {
 };
 
 /**
- * 实例化时将用到的日子方法
+ * 实例化时将用到的日子方法(用户滑动选择月份后，同样也将调用该方法)
  * @param  {integer}   year     用户选择的年份
  * @param  {integer}   month    用户选择的月份
  * @param  {Function} callback 回调函数，已经在组件中实现相关功能，只要把可用数据传入即可
