@@ -91,6 +91,7 @@ function formatMonth (year) {
     return arr;
 }
 function formatDate (year, month) {
+    var count;
     if (/^1|3|5|7|8|10|12$/.test(month)) {
         count=31;
     }
