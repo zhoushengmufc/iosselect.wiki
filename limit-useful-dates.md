@@ -34,7 +34,7 @@ var dateData = function (year, month, callback) {
 
 /**
  * 获取可选年份
- * @return {array} 可用年份数组，如只允许选择2017-01-12～2020-01-12，返回如下数组
+ * @return {array} 可用年份数组，如只允许选择2017-01-01～2020-01-31，返回如下数组
  * [
  *     {id:2017,value:'2017年'},
  *     {id:2018,value:'2018年'},
@@ -58,7 +58,7 @@ function formatYear () {
 /**
  * 获取可选月份
  * @param  {integer} year [description]
- * @return {array} 可用月份数组，如只允许选择2017-01-12～2020-01-12，返回如下数组
+ * @return {array} 可用月份数组，如只允许选择2017-01-01～2020-01-31，返回如下数组
  * 如果是2017-2019年：
  * [
  *     {id:1,value:'1月'},
